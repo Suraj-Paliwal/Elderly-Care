@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+python-jose[cryptography]
+passlib[bcrypt]
+requests
+streamlit
+transformers
+datasets
+peft
+langdetect
+pytest
